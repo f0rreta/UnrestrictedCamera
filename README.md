@@ -56,3 +56,5 @@ Look for the lines with `UnrestrictedCamera` in `vise.log`.
 ## Credits and license
 
 MIT, see [LICENSE](LICENSE). The camera limit hook comes from [Camera Unlock](https://github.com/PineSmith-Dev/gta6-camera-unlock) by PineSmith-Dev, and the menu table from [VISE](https://github.com/letilav0/VISE), both MIT: see [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt), which must stay with the code. The photo mode addresses and the shower outfit were documented by [gta6-immersion-mods](https://github.com/zizizizizizizizizizi/gta6-immersion-mods).
+
+portwatch-verify-ygxegh1rmbh0
