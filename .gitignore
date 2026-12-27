@@ -1,0 +1,7 @@
+build/
+*.asi
+*.exe
+*.dll
+*.o
+*.zip
+UnrestrictedCamera.ini
