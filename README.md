@@ -1,4 +1,4 @@
-<img width="1024" height="600" alt="unrestrictedcamera" src="https://github.com/user-attachments/assets/e2f05dbe-79a4-432f-a548-db6f75978fce" />
+<img width="1024" height="600" alt="unrestrictedcamera" src="https://github.com/user-attachments/assets/823edf87-9645-4d50-8490-d09e4717b840" />
 
 # UnrestrictedCamera 1.0.0
 
